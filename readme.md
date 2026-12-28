@@ -29,8 +29,7 @@ The target variable is `G3`, representing the final mathematics grade.
 - Jupyter Notebook
 
 ## Project Structure
-
-
+```text
 student-performance-analysis/
 │
 ├── data/
@@ -52,7 +51,7 @@ student-performance-analysis/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 
 ## Exploratory Data Analysis
 
