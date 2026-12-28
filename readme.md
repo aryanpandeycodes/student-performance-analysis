@@ -30,23 +30,29 @@ The target variable is `G3`, representing the final mathematics grade.
 
 ## Project Structure
 
-```text
+
 student-performance-analysis/
 │
 ├── data/
 │   ├── raw/
+│   │   └── student-mat.csv
 │   └── processed/
 │
 ├── notebooks/
 │   └── 01_student_performance_eda.ipynb
 │
 ├── src/
-├── visualizations/
+│
+├── visualisation/
+│   ├── correlation_heatmap.png
+│   ├── finalgrades_distribution.png
+│   ├── student_age_distribution.png
+│   └── studytime_vs_grade.png
 │
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-```
+
 
 ## Exploratory Data Analysis
 
