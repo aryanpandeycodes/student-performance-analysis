@@ -71,9 +71,6 @@ The project explores:
 ## Visualizations
 
 ### 1. Age Distribution
-## Visualizations
-
-### 1. Age Distribution
 ![Age Distribution](visualisation/student_age_distribution.png)
 
 # Key findings- Students vary from 15 to 22 with maximum number of students aged between 15-18
