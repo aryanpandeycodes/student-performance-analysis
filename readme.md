@@ -89,7 +89,7 @@ The project explores:
 # Key findings- higher study time provides higher median final grade and the circle at 0 represents potential outlier
 
 ### 4. Correlation Heatmap
-![Correlation Heatmap](visualisation/correlation_heatmap.png)
+![Correlation Heatmap](visualisation/corelation_heatmap.png)
 
 # Key findings- focusing on G1 , G2 and G3, the heatmap shows that the grades are highly interdependent/correlated to each other.
 
